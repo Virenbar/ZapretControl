@@ -8,6 +8,7 @@ namespace ZapretControl
         private const string ConfigName = "Config.xml";
 
         public static string ConfigPath => Path.Combine(StartupPath, ConfigName);
+        public static string ZapretName => "winws2.exe";
 
         #region StartupPath
         /*

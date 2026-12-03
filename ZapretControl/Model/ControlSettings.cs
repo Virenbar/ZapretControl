@@ -8,6 +8,7 @@
         public string ScriptName { get; set; }
         public string ScriptPath { get; set; }
         public bool StopDriver { get; set; }
+        public string YoutubeWSMode { get; set; } = YoutubeWS.Disabled;
         public string ZapretDirectory { get; set; }
         public string ZapretPath { get; set; }
     }

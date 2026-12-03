@@ -27,11 +27,18 @@ namespace ZapretControl
             var zapret = new FileInfo(Settings.ZapretPath);
             var script = File.ReadAllText(Settings.ScriptPath);
             var arguments = Regex.Match(script, "--.*", RegexOptions.Singleline).Value;
+            // GameFilter
             var game = Settings.GameFilterMode;
             arguments = arguments.Replace("%GameFilterUDP%", game.UDP ? game.UDPRange : "12");
             arguments = arguments.Replace("%GameFilterTCP%", game.TCP ? game.TCPRange : "12");
+            // YoutubeWS
+            var (Options, Profile) = YoutubeWS.GetArguments(Settings.YoutubeWSMode);
+            arguments = arguments.Replace("%YoutubeWSOptions%", Options);
+            arguments = arguments.Replace("%YoutubeWSProfile%", Profile);
+            // Folders
             arguments = arguments.Replace("%BIN%", $@"bin\");
             arguments = arguments.Replace("%LISTS%", $@"lists\");
+            arguments = arguments.Replace("%LUA%", $@"lua\");
 
             var StartInfo = new ProcessStartInfo
             {

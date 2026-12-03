@@ -30,7 +30,7 @@ namespace ZapretControl
                 .OrderBy(S => S.Length).ThenBy(S => S)
                 .Select(S => new FileInfo(S))
                 .ToList();
-            Settings.ZapretPath = Directory.EnumerateFiles(Constants.StartupPath, "winws.exe", SearchOption.AllDirectories).FirstOrDefault();
+            Settings.ZapretPath = Directory.EnumerateFiles(Constants.StartupPath, Constants.ZapretName, SearchOption.AllDirectories).FirstOrDefault();
             Settings.ZapretDirectory = scripts.FirstOrDefault()?.DirectoryName;
             BS_ControlSettings.DataSource = Settings;
 
