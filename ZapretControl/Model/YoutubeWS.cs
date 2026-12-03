@@ -21,7 +21,7 @@ namespace ZapretControl.Model
         }
 
         public static string Disabled => "disabled";
-        public static List<string> Keys => Modes.Keys.ToList();
+        public static string[] Keys => Modes.Keys.ToArray();
         public string Actions { get; set; }
         public string Extra { get; set; }
 

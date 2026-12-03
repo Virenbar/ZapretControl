@@ -193,4 +193,7 @@ Default: 1024-65535</value>
   <data name="SwitchIPSet" xml:space="preserve">
     <value>Switch IP-set</value>
   </data>
+  <data name="YoutubeWSMode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
 </root>

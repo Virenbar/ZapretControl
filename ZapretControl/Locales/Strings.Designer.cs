@@ -285,5 +285,14 @@ namespace ZapretControl.Locales {
                 return ResourceManager.GetString("SwitchIPSet", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Mode.
+        /// </summary>
+        internal static string YoutubeWSMode {
+            get {
+                return ResourceManager.GetString("YoutubeWSMode", resourceCulture);
+            }
+        }
     }
 }
