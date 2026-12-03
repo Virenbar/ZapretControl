@@ -40,15 +40,21 @@
             CB_UDP = new System.Windows.Forms.CheckBox();
             CB_TCP = new System.Windows.Forms.CheckBox();
             GB_GameFilter = new System.Windows.Forms.GroupBox();
-            tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
+            TLP_GameFilter = new System.Windows.Forms.TableLayoutPanel();
             TB_UDP = new System.Windows.Forms.TextBox();
             TB_TCP = new System.Windows.Forms.TextBox();
             L_Note = new System.Windows.Forms.Label();
+            CB_YoutubeWS = new System.Windows.Forms.ComboBox();
+            GP_YoutubeWS = new System.Windows.Forms.GroupBox();
+            TLP_YoutubeWS = new System.Windows.Forms.TableLayoutPanel();
+            L_Mode = new System.Windows.Forms.Label();
             flowLayoutPanel3.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             GB_GameFilter.SuspendLayout();
-            tableLayoutPanel2.SuspendLayout();
+            TLP_GameFilter.SuspendLayout();
+            GP_YoutubeWS.SuspendLayout();
+            TLP_YoutubeWS.SuspendLayout();
             SuspendLayout();
             // 
             // CB_Minimized
@@ -114,7 +120,7 @@
             tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
             tableLayoutPanel1.Controls.Add(flowLayoutPanel1, 1, 0);
             tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Bottom;
-            tableLayoutPanel1.Location = new System.Drawing.Point(3, 225);
+            tableLayoutPanel1.Location = new System.Drawing.Point(3, 275);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 1;
             tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
@@ -190,7 +196,7 @@
             // 
             GB_GameFilter.AutoSize = true;
             GB_GameFilter.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            GB_GameFilter.Controls.Add(tableLayoutPanel2);
+            GB_GameFilter.Controls.Add(TLP_GameFilter);
             GB_GameFilter.Dock = System.Windows.Forms.DockStyle.Top;
             GB_GameFilter.Location = new System.Drawing.Point(3, 103);
             GB_GameFilter.Name = "GB_GameFilter";
@@ -199,27 +205,27 @@
             GB_GameFilter.TabStop = false;
             GB_GameFilter.Text = "GameFilter";
             // 
-            // tableLayoutPanel2
+            // TLP_GameFilter
             // 
-            tableLayoutPanel2.AutoSize = true;
-            tableLayoutPanel2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            tableLayoutPanel2.ColumnCount = 2;
-            tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
-            tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            tableLayoutPanel2.Controls.Add(TB_UDP, 1, 1);
-            tableLayoutPanel2.Controls.Add(TB_TCP, 1, 0);
-            tableLayoutPanel2.Controls.Add(CB_TCP, 0, 0);
-            tableLayoutPanel2.Controls.Add(CB_UDP, 0, 1);
-            tableLayoutPanel2.Controls.Add(L_Note, 0, 2);
-            tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
-            tableLayoutPanel2.Location = new System.Drawing.Point(3, 19);
-            tableLayoutPanel2.Name = "tableLayoutPanel2";
-            tableLayoutPanel2.RowCount = 3;
-            tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            tableLayoutPanel2.Size = new System.Drawing.Size(272, 73);
-            tableLayoutPanel2.TabIndex = 0;
+            TLP_GameFilter.AutoSize = true;
+            TLP_GameFilter.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            TLP_GameFilter.ColumnCount = 2;
+            TLP_GameFilter.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_GameFilter.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_GameFilter.Controls.Add(TB_UDP, 1, 1);
+            TLP_GameFilter.Controls.Add(TB_TCP, 1, 0);
+            TLP_GameFilter.Controls.Add(CB_TCP, 0, 0);
+            TLP_GameFilter.Controls.Add(CB_UDP, 0, 1);
+            TLP_GameFilter.Controls.Add(L_Note, 0, 2);
+            TLP_GameFilter.Dock = System.Windows.Forms.DockStyle.Fill;
+            TLP_GameFilter.Location = new System.Drawing.Point(3, 19);
+            TLP_GameFilter.Name = "TLP_GameFilter";
+            TLP_GameFilter.RowCount = 3;
+            TLP_GameFilter.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_GameFilter.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_GameFilter.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_GameFilter.Size = new System.Drawing.Size(272, 73);
+            TLP_GameFilter.TabIndex = 0;
             // 
             // TB_UDP
             // 
@@ -240,25 +246,77 @@
             // L_Note
             // 
             L_Note.AutoSize = true;
-            tableLayoutPanel2.SetColumnSpan(L_Note, 2);
+            TLP_GameFilter.SetColumnSpan(L_Note, 2);
             L_Note.Location = new System.Drawing.Point(3, 58);
             L_Note.Name = "L_Note";
             L_Note.Size = new System.Drawing.Size(132, 15);
             L_Note.TabIndex = 15;
             L_Note.Text = "SettingsGameFilterNote";
             // 
+            // CB_YoutubeWS
+            // 
+            CB_YoutubeWS.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_YoutubeWS.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_YoutubeWS.FormattingEnabled = true;
+            CB_YoutubeWS.Location = new System.Drawing.Point(47, 3);
+            CB_YoutubeWS.Name = "CB_YoutubeWS";
+            CB_YoutubeWS.Size = new System.Drawing.Size(108, 23);
+            CB_YoutubeWS.TabIndex = 13;
+            // 
+            // GP_YoutubeWS
+            // 
+            GP_YoutubeWS.AutoSize = true;
+            GP_YoutubeWS.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            GP_YoutubeWS.Controls.Add(TLP_YoutubeWS);
+            GP_YoutubeWS.Dock = System.Windows.Forms.DockStyle.Top;
+            GP_YoutubeWS.Location = new System.Drawing.Point(3, 198);
+            GP_YoutubeWS.Name = "GP_YoutubeWS";
+            GP_YoutubeWS.Size = new System.Drawing.Size(278, 51);
+            GP_YoutubeWS.TabIndex = 14;
+            GP_YoutubeWS.TabStop = false;
+            GP_YoutubeWS.Text = "Youtube WS";
+            // 
+            // TLP_YoutubeWS
+            // 
+            TLP_YoutubeWS.AutoSize = true;
+            TLP_YoutubeWS.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            TLP_YoutubeWS.ColumnCount = 3;
+            TLP_YoutubeWS.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_YoutubeWS.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            TLP_YoutubeWS.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            TLP_YoutubeWS.Controls.Add(L_Mode, 0, 0);
+            TLP_YoutubeWS.Controls.Add(CB_YoutubeWS, 1, 0);
+            TLP_YoutubeWS.Dock = System.Windows.Forms.DockStyle.Top;
+            TLP_YoutubeWS.Location = new System.Drawing.Point(3, 19);
+            TLP_YoutubeWS.Name = "TLP_YoutubeWS";
+            TLP_YoutubeWS.RowCount = 1;
+            TLP_YoutubeWS.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_YoutubeWS.Size = new System.Drawing.Size(272, 29);
+            TLP_YoutubeWS.TabIndex = 16;
+            // 
+            // L_Mode
+            // 
+            L_Mode.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            L_Mode.AutoSize = true;
+            L_Mode.Location = new System.Drawing.Point(3, 7);
+            L_Mode.Name = "L_Mode";
+            L_Mode.Size = new System.Drawing.Size(38, 15);
+            L_Mode.TabIndex = 15;
+            L_Mode.Text = "Mode";
+            // 
             // FormSettings
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            ClientSize = new System.Drawing.Size(284, 261);
+            ClientSize = new System.Drawing.Size(284, 311);
             ControlBox = false;
+            Controls.Add(GP_YoutubeWS);
             Controls.Add(GB_GameFilter);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(flowLayoutPanel3);
-            MaximumSize = new System.Drawing.Size(400, 300);
-            MinimumSize = new System.Drawing.Size(300, 300);
+            MaximumSize = new System.Drawing.Size(400, 350);
+            MinimumSize = new System.Drawing.Size(300, 350);
             Name = "FormSettings";
             Padding = new System.Windows.Forms.Padding(3);
             ShowInTaskbar = false;
@@ -272,8 +330,12 @@
             flowLayoutPanel1.PerformLayout();
             GB_GameFilter.ResumeLayout(false);
             GB_GameFilter.PerformLayout();
-            tableLayoutPanel2.ResumeLayout(false);
-            tableLayoutPanel2.PerformLayout();
+            TLP_GameFilter.ResumeLayout(false);
+            TLP_GameFilter.PerformLayout();
+            GP_YoutubeWS.ResumeLayout(false);
+            GP_YoutubeWS.PerformLayout();
+            TLP_YoutubeWS.ResumeLayout(false);
+            TLP_YoutubeWS.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -292,9 +354,13 @@
         private System.Windows.Forms.CheckBox CB_UDP;
         private System.Windows.Forms.CheckBox CB_TCP;
         private System.Windows.Forms.GroupBox GB_GameFilter;
-        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel2;
+        private System.Windows.Forms.TableLayoutPanel TLP_GameFilter;
         private System.Windows.Forms.TextBox TB_UDP;
         private System.Windows.Forms.TextBox TB_TCP;
         private System.Windows.Forms.Label L_Note;
+        private System.Windows.Forms.ComboBox CB_YoutubeWS;
+        private System.Windows.Forms.GroupBox GP_YoutubeWS;
+        private System.Windows.Forms.TableLayoutPanel TLP_YoutubeWS;
+        private System.Windows.Forms.Label L_Mode;
     }
 }
